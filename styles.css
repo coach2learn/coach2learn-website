@@ -89,6 +89,11 @@ nav {
   flex-shrink: 0;
 }
 .logo span { color: var(--accent); }
+.logo img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
 .nav-links {
   display: flex;
   align-items: center;
