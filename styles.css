@@ -97,7 +97,7 @@ nav .logo {
 }
 nav .logo img {
   display: block;
-  height: 40px;
+  height: 28px;
   width: auto;
   max-width: 100%;
   flex-shrink: 0;
@@ -653,7 +653,7 @@ a.btn-white[aria-current="page"] {
 }
 @media (max-width: 680px) {
   nav { padding: 0.9rem 1.15rem; }
-  nav .logo img { height: 36px; }
+  nav .logo img { height: 26px; }
   .nav-links { width: 100%; justify-content: flex-start; gap: 0.9rem; }
   .nav-links .btn { margin-left: auto; }
   .hero { padding: 3.6rem 1.25rem 3.2rem; }
