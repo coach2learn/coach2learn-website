@@ -1,10 +1,30 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2N0M6NBLQL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2N0M6NBLQL');
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest ? event.target.closest('a[href]') : null;
+      if (!link) return;
+      try {
+        var url = new URL(link.href);
+        if (url.hostname === 'calendly.com' && url.pathname.indexOf('/coach2learn/') === 0) {
+          gtag('event', 'book_intro_call_click', { link_url: link.href });
+        } else if (url.hostname === 'buy.stripe.com') {
+          gtag('event', 'stripe_checkout_click', { link_url: link.href });
+        }
+      } catch (e) {}
+    });
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy | Tim Girard Coaching</title>
-  <meta name="description" content="What coach2learn.ca does with information: Calendly for booking, Stripe for payment, MailerLite if you join the list, and Google Fonts. No analytics tracker on this site." />
+  <meta name="description" content="What coach2learn.ca does with information: Calendly for booking, Stripe for payment, MailerLite if you join the list, Google Fonts, and Google Analytics for site measurement." />
   <link rel="canonical" href="https://coach2learn.ca/privacy" />
   <meta property="og:title" content="Privacy | Tim Girard Coaching" />
   <meta property="og:description" content="A plain account of what this site does with information." />
@@ -35,7 +55,7 @@
     <p>This page says what happens to information when you use coach2learn.ca. Tim Girard runs the practice. Coach2Learn is the business name. This is a plain description, not a contract and not a legal opinion.</p>
 
     <h2>This website</h2>
-    <p>The pages are static files. There is no account to create here, and Tim has not added an analytics tool or an advertising pixel. The site does not ask you to log in.</p>
+    <p>The pages are static files. There is no account to create here, and the site does not ask you to log in. Tim uses Google Analytics 4 to understand how the site is used, such as pages visited, approximate location, device and browser type, and clicks on booking and payment links. Google Analytics uses cookies and similar identifiers for this measurement. Tim has not added an advertising pixel.</p>
 
     <h2>Booking with Calendly</h2>
     <p>The free intro call is booked on Calendly: <a href="https://calendly.com/coach2learn/30min" target="_blank" rel="noopener noreferrer">Intro Call with Tim Girard</a>. It is 30 minutes on Google Meet. Calendly receives what you submit there, such as your name, email address, and the time you pick. Google Meet is how the call itself runs.</p>

@@ -1,6 +1,26 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2N0M6NBLQL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2N0M6NBLQL');
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest ? event.target.closest('a[href]') : null;
+      if (!link) return;
+      try {
+        var url = new URL(link.href);
+        if (url.hostname === 'calendly.com' && url.pathname.indexOf('/coach2learn/') === 0) {
+          gtag('event', 'book_intro_call_click', { link_url: link.href });
+        } else if (url.hostname === 'buy.stripe.com') {
+          gtag('event', 'stripe_checkout_click', { link_url: link.href });
+        }
+      } catch (e) {}
+    });
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tim Girard Coaching | Personal Growth</title>
